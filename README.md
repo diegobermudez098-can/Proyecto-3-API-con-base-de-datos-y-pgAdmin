@@ -1,6 +1,6 @@
 # Proyecto 3: API REST con Node.js, Express y PostgreSQL (Dockerizado)
 
-Este proyecto corresponde a la evidencia de desarrollo e implementación de servicios backend utilizando contenedores Docker, desarrollado para el programa de **Análisis y Desarrollo de Software (ADSO)** del SENA.
+Este proyecto corresponde a la evidencia de desarrollo e implementación de servicios backend utilizando contenedores Docker, desarrollado para el programa de **Análisis y Desarrollo de Software (ADSO)**.
 
 ## 🚀 Tecnologías Utilizadas
 * **Node.js & Express:** Framework para la construcción de la API RESTful.
